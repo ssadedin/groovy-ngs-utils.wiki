@@ -1,5 +1,3 @@
-# Bazam
-
 **Note**: since we only just came up with the name “bazam", it’s actually just called “Pairs” currently. Expect a rename in the future!
 
 ## Build / Install
