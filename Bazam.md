@@ -60,6 +60,11 @@ Use the `-namepos` option to cause reads to be emitted with modified read names 
 positions in the source BAM file. This is useful if you want to track where reads came from after downstream
 processing (for example, comparing two aligners, etc).
 
+## Advanced Example
 
+You can see an advanced example of Bazam being used in the STRetch pipeline:
 
+https://github.com/Oshlack/STRetch/blob/feat-faster-bam-pipeline/pipelines/pipeline_stages.groovy#L101
+
+Note that in this example it is invoked using a pure `java` command.
 
